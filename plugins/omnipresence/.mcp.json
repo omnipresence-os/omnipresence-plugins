@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "omnipresence": {
+      "type": "http",
+      "url": "https://api.getomnipresence.com/mcp"
+    }
+  }
+}

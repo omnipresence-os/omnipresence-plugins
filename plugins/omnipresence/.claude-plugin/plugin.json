@@ -1,6 +1,6 @@
 {
   "name": "omnipresence",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Track how your brand shows up in ChatGPT, Claude, Gemini and Perplexity answers: mention rate, the searches the models run, cited sources and share of voice against competitors. Includes a tested AI search methodology and per-project memory. Needs an Omnipresence account (7-day trial).",
   "author": {
     "name": "Omnipresence",
@@ -10,16 +10,18 @@
   "homepage": "https://getomnipresence.com",
   "repository": "https://github.com/omnipresence-os/omnipresence-plugins",
   "license": "MIT",
-  "keywords": ["seo", "ai-search", "geo", "brand-visibility", "chatgpt", "perplexity", "mcp"],
+  "keywords": [
+    "seo",
+    "ai-search",
+    "geo",
+    "brand-visibility",
+    "chatgpt",
+    "perplexity",
+    "mcp"
+  ],
   "icon": "./icon.png",
   "documentationUrl": "https://getomnipresence.com/docs/agent-mcp/connect-claude-code",
   "supportUrl": "https://getomnipresence.com/docs/agent-mcp",
   "privacyPolicyUrl": "https://getomnipresence.com/privacy",
-  "termsOfServiceUrl": "https://getomnipresence.com/terms",
-  "mcpServers": {
-    "omnipresence": {
-      "type": "http",
-      "url": "https://api.getomnipresence.com/mcp"
-    }
-  }
+  "termsOfServiceUrl": "https://getomnipresence.com/terms"
 }

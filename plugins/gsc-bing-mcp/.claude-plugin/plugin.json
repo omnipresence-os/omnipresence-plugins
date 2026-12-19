@@ -1,6 +1,6 @@
 {
   "name": "gsc-bing-mcp",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Google Search Console and Bing Webmaster Tools in one MCP server. Every Search Console, Indexing and Bing Webmaster API method, plus analysis tools such as striking distance, content decay, cannibalization and Google vs Bing for a page. Sign in with Google; read-only by default.",
   "author": {
     "name": "Omnipresence",
@@ -10,16 +10,16 @@
   "homepage": "https://github.com/omnipresence-os/gsc-bing-mcp",
   "repository": "https://github.com/omnipresence-os/gsc-bing-mcp",
   "license": "MIT",
-  "keywords": ["seo", "google-search-console", "bing-webmaster-tools", "search-analytics", "mcp"],
+  "keywords": [
+    "seo",
+    "google-search-console",
+    "bing-webmaster-tools",
+    "search-analytics",
+    "mcp"
+  ],
   "icon": "./icon.png",
   "documentationUrl": "https://github.com/omnipresence-os/gsc-bing-mcp#readme",
   "supportUrl": "https://github.com/omnipresence-os/gsc-bing-mcp/issues",
   "privacyPolicyUrl": "https://getomnipresence.com/privacy",
-  "termsOfServiceUrl": "https://getomnipresence.com/terms",
-  "mcpServers": {
-    "gsc": {
-      "type": "http",
-      "url": "https://mcp.getomnipresence.com/gsc-mcp"
-    }
-  }
+  "termsOfServiceUrl": "https://getomnipresence.com/terms"
 }
