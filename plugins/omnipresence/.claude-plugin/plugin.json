@@ -8,7 +8,7 @@
     "url": "https://getomnipresence.com"
   },
   "homepage": "https://getomnipresence.com",
-  "repository": "https://github.com/boshify/omnipresence-plugins",
+  "repository": "https://github.com/omnipresence-os/omnipresence-plugins",
   "license": "MIT",
   "keywords": ["seo", "ai-search", "geo", "brand-visibility", "chatgpt", "perplexity", "mcp"],
   "icon": "./icon.png",

@@ -12,7 +12,7 @@ Both are remote servers. There is nothing to install or run locally, and no API 
 ## Install in Claude Code
 
 ```bash
-claude plugin marketplace add boshify/omnipresence-plugins
+claude plugin marketplace add omnipresence-os/omnipresence-plugins
 claude plugin install omnipresence@omnipresence
 claude plugin install gsc-bing-mcp@omnipresence
 ```
