@@ -7,13 +7,13 @@
     "email": "omni@getomnipresence.com",
     "url": "https://getomnipresence.com"
   },
-  "homepage": "https://github.com/boshify/gsc-mcp",
-  "repository": "https://github.com/boshify/gsc-mcp",
+  "homepage": "https://github.com/omnipresence-os/gsc-bing-mcp",
+  "repository": "https://github.com/omnipresence-os/gsc-bing-mcp",
   "license": "MIT",
   "keywords": ["seo", "google-search-console", "bing-webmaster-tools", "search-analytics", "mcp"],
   "icon": "./icon.png",
-  "documentationUrl": "https://github.com/boshify/gsc-mcp#readme",
-  "supportUrl": "https://github.com/boshify/gsc-mcp/issues",
+  "documentationUrl": "https://github.com/omnipresence-os/gsc-bing-mcp#readme",
+  "supportUrl": "https://github.com/omnipresence-os/gsc-bing-mcp/issues",
   "privacyPolicyUrl": "https://getomnipresence.com/privacy",
   "termsOfServiceUrl": "https://getomnipresence.com/terms",
   "mcpServers": {

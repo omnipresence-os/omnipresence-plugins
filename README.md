@@ -5,7 +5,7 @@ MCP servers from [Omnipresence](https://getomnipresence.com) for AI search and S
 | Plugin | What it does | Server URL |
 |---|---|---|
 | `omnipresence` | Tracks how your brand shows up in ChatGPT, Claude, Gemini and Perplexity answers: mention rate, the searches the models run, cited sources and share of voice against competitors. Comes with a tested AI search methodology and per-project memory. Needs an Omnipresence account; every plan starts with a 7-day trial. | `https://api.getomnipresence.com/mcp` |
-| `gsc-bing-mcp` | Google Search Console and Bing Webmaster Tools in one server, with analysis tools such as striking distance, content decay and cannibalization. Read-only by default. [Source code](https://github.com/boshify/gsc-mcp). | `https://mcp.getomnipresence.com/gsc-mcp` |
+| `gsc-bing-mcp` | Google Search Console and Bing Webmaster Tools in one server, with analysis tools such as striking distance, content decay and cannibalization. Read-only by default. [Source code](https://github.com/omnipresence-os/gsc-bing-mcp). | `https://mcp.getomnipresence.com/gsc-mcp` |
 
 Both are remote servers. There is nothing to install or run locally, and no API key to paste: you sign in through your browser the first time a tool needs it.
 
