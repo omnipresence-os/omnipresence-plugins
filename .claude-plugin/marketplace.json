@@ -1,0 +1,25 @@
+{
+  "name": "omnipresence",
+  "owner": {
+    "name": "Omnipresence",
+    "email": "omni@getomnipresence.com",
+    "url": "https://getomnipresence.com"
+  },
+  "metadata": {
+    "description": "MCP servers from Omnipresence for AI search and SEO work: track how your brand shows up in AI answers, and bring Google Search Console and Bing Webmaster data into your agent."
+  },
+  "plugins": [
+    {
+      "name": "omnipresence",
+      "source": "./plugins/omnipresence",
+      "description": "Track how your brand shows up in ChatGPT, Claude, Gemini and Perplexity answers, and work on it with a tested AI search methodology.",
+      "category": "marketing"
+    },
+    {
+      "name": "gsc-bing-mcp",
+      "source": "./plugins/gsc-bing-mcp",
+      "description": "Google Search Console and Bing Webmaster Tools over MCP: search analytics, URL inspection, sitemaps and SEO analysis tools.",
+      "category": "marketing"
+    }
+  ]
+}
