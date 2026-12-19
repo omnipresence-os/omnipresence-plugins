@@ -1,0 +1,11 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.getomnipresence/gsc-bing-mcp",
+  "title": "GSC Bing MCP",
+  "description": "Google Search Console and Bing Webmaster Tools over MCP, with built-in SEO analysis tools.",
+  "version": "1.0.0",
+  "websiteUrl": "https://github.com/boshify/gsc-mcp",
+  "repository": { "url": "https://github.com/boshify/gsc-mcp", "source": "github" },
+  "icons": [{ "src": "https://getomnipresence.com/icon-512.png", "mimeType": "image/png", "sizes": ["512x512"] }],
+  "remotes": [{ "type": "streamable-http", "url": "https://mcp.getomnipresence.com/gsc-mcp" }]
+}

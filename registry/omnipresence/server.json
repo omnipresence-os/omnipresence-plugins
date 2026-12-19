@@ -1,0 +1,10 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.getomnipresence/omnipresence",
+  "title": "Omnipresence",
+  "description": "Track how your brand shows up in ChatGPT, Claude, Gemini and Perplexity answers.",
+  "version": "1.0.0",
+  "websiteUrl": "https://getomnipresence.com",
+  "icons": [{ "src": "https://getomnipresence.com/icon-512.png", "mimeType": "image/png", "sizes": ["512x512"] }],
+  "remotes": [{ "type": "streamable-http", "url": "https://api.getomnipresence.com/mcp" }]
+}
